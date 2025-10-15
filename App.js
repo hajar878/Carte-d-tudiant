@@ -1,6 +1,9 @@
+
+{/* Kajaj fatima Ezzahra G 41*/}
+
+
 import React from 'react';
 import { Image, StyleSheet, Text, View } from 'react-native';
-
 export default function App() {
   return (
     <View style={styles.container}>
